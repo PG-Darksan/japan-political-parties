@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>日本政党史アーカイブ（1874–2026）｜時系列でたどる日本の政党の歴史</title>
+  <meta
+    name="description"
+    content="1874年の愛国公党から自由民権運動、立憲政友会・立憲民政党の二大政党期、55年体制、1993年政界再編、2009年政権交代、2025–2026年の多党化・連立再編まで、日本の政党の歴史を公的資料に基づき時系列順・系譜図付きで中立的に解説するWebアーカイブ。"
+  />
+  <meta property="og:title" content="日本政党史アーカイブ（1874–2026）｜時系列でたどる日本の政党の歴史" />
+  <meta
+    property="og:description"
+    content="明治から令和（2026年）まで約150年の日本政党史を、時系列年表・インタラクティブ政党系譜図・現代政党一覧・制度解説・クイズで体系的に学べるWebサイト。"
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ja_JP" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+  <!-- Editorial Japanese & Monospace Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Noto+Sans+JP:wght@400;500;600;700&family=Shippori+Mincho:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">本文へスキップ</a>
+
+  <!-- ====================================================================
+       STICKY EDITORIAL HEADER
+       ==================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="日本政党史アーカイブ トップへ">
+        <img class="brand-mark" src="./favicon.svg" width="34" height="34" alt="" />
+        <span class="brand-text">
+          <span class="brand-title">日本政党史アーカイブ</span>
+          <span class="brand-sub">JAPAN POLITICAL PARTIES · 1874–2026</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="主要セクションナビゲーション">
+        <a class="nav-link" href="#eras">6つの時代</a>
+        <a class="nav-link" href="#timeline">時系列年表</a>
+        <a class="nav-link" href="#genealogy">政党系譜図</a>
+        <a class="nav-link" href="#current-parties">現代の政党</a>
+        <a class="nav-link" href="#glossary">制度・用語</a>
+        <a class="nav-link" href="#quiz">理解度クイズ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-vc-pill" href="#visitor-counter" title="来客数カウンターの詳細を見る">
+          <span class="vc-dot" id="header-vc-dot" aria-hidden="true"></span>
+          <span class="header-vc-label">来客数</span>
+          <span class="header-vc-num" id="header-visitor-count">--</span>
+        </a>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="main-nav"
+          aria-label="メニューを開閉"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ====================================================================
+         HERO SECTION
+         ==================================================================== -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <p class="hero-kicker">CHRONOLOGICAL ARCHIVE · 1874 — 2026</p>
+            <h1 id="hero-heading">日本の政党の歴史を、<br />時系列でたどる。</h1>
+            <p class="hero-lead">
+              1874年の愛国公党結成と自由民権運動の幕開けから、戦前の二大政党交替（「憲政の常道」）と大政翼賛会による解党、戦後民主化と38年続いた「55年体制」、1993年以降の政界再編・政権交代、そして2025〜2026年の多党化と連立再編まで——約150年にわたる日本の政党の変遷を、公的記録に基づき時系列順・系譜図付きで整理しました。
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#timeline" id="hero-cta-timeline">時系列年表を1874年から読む</a>
+              <a class="btn btn-secondary" href="#genealogy" id="hero-cta-genealogy">インタラクティブ系譜図を見る</a>
+            </div>
+            <div class="hero-meta-strip" aria-label="収録データの概要">
+              <div class="hero-stat">
+                <span class="hero-stat-value">152年</span>
+                <span class="hero-stat-label">1874年〜2026年11月を網羅</span>
+              </div>
+              <div class="hero-stat">
+                <span class="hero-stat-value">6時代 · 3系譜図</span>
+                <span class="hero-stat-label">明治・大正・昭和・平成・令和</span>
+              </div>
+              <div class="hero-stat">
+                <span class="hero-stat-value">13政党</span>
+                <span class="hero-stat-label">2026年11月時点の国会勢力反映</span>
+              </div>
+            </div>
+          </div>
+
+          <figure class="hero-figure">
+            <img
+              src="./assets/diet-archive-hero.jpg"
+              width="1200"
+              height="900"
+              alt="国会議事堂をモチーフにした銅版画・墨絵調の歴史アーカイブ挿絵"
+            />
+            <figcaption class="hero-figcaption">
+              <span>国会議事堂と近代議会政治の歩み</span>
+              <span>1874（明治7）– 2026（令和8）</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="editorial-policy-bar" role="note" aria-label="編集方針と主な出典">
+          <strong>編集方針・出典について：</strong>
+          本サイトは特定の政党や政治的立場を支持・評価するものではなく、<strong>国立国会図書館（NDL）「史料にみる日本の近代」「主要政党の変遷と国会内勢力の推移」</strong>、<strong>首相官邸「歴代内閣」</strong>、<strong>総務省「政党・政治資金団体一覧」「国政選挙結果調」</strong>、<strong>衆議院・参議院公表資料</strong>に基づき、客観的事実を中立的に整理しています。
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 1: 6 HISTORICAL ERAS OVERVIEW
+         ==================================================================== -->
+    <section class="section section-alt" id="eras" aria-labelledby="eras-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">SECTION 01 · SIX HISTORICAL ERAS</p>
+            <h2 id="eras-heading">6つの時代区分で見る日本政党史の流れ</h2>
+            <p class="section-desc">
+              日本の政党政治は、選挙制度・憲法体制・国際環境の変化とともに大きく6つの段階を経て発展してきました。各カードをクリックすると、下の時系列年表で該当時代へ絞り込みます。
+            </p>
+          </div>
+        </div>
+
+        <div class="eras-grid" id="eras-grid">
+          <!-- Populated by js/app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 2: INTERACTIVE CHRONOLOGICAL TIMELINE
+         ==================================================================== -->
+    <section class="section" id="timeline" aria-labelledby="timeline-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">SECTION 02 · CHRONOLOGICAL TIMELINE (1874–2026)</p>
+            <h2 id="timeline-heading">日本政党史 時系列年表</h2>
+            <p class="section-desc">
+              1874年の愛国公党結成から2026年9月の中道改革連合解体・民主改革の会結成までを時系列順に収録。時代区分・出来事種別・キーワード検索・政党タグのクリックで自在に絞り込めます。
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-controls" aria-label="年表フィルターと検索">
+          <div class="control-row">
+            <div class="filter-group" role="group" aria-label="時代で絞り込む">
+              <button type="button" class="filter-btn is-active" data-filter-era="all" id="filter-era-all" aria-pressed="true">すべて</button>
+              <button type="button" class="filter-btn" data-filter-era="meiji" id="filter-era-meiji" aria-pressed="false">明治 (1874–1912)</button>
+              <button type="button" class="filter-btn" data-filter-era="prewar" id="filter-era-prewar" aria-pressed="false">大正・戦前 (1912–1945)</button>
+              <button type="button" class="filter-btn" data-filter-era="postwar" id="filter-era-postwar" aria-pressed="false">戦後再建 (1945–1955)</button>
+              <button type="button" class="filter-btn" data-filter-era="system55" id="filter-era-system55" aria-pressed="false">55年体制 (1955–1993)</button>
+              <button type="button" class="filter-btn" data-filter-era="heisei" id="filter-era-heisei" aria-pressed="false">平成再編 (1993–2008)</button>
+              <button type="button" class="filter-btn" data-filter-era="modern" id="filter-era-modern" aria-pressed="false">現代・令和 (2009–2026)</button>
+            </div>
+          </div>
+
+          <div class="control-row">
+            <div class="filter-group" role="group" aria-label="出来事の種別で絞り込む">
+              <button type="button" class="filter-btn is-active" data-filter-cat="all" id="filter-cat-all" aria-pressed="true">全種別</button>
+              <button type="button" class="filter-btn" data-filter-cat="founding" id="filter-cat-founding" aria-pressed="false">結党・合流</button>
+              <button type="button" class="filter-btn" data-filter-cat="split" id="filter-cat-split" aria-pressed="false">分裂・解党</button>
+              <button type="button" class="filter-btn" data-filter-cat="government" id="filter-cat-government" aria-pressed="false">政権・連立</button>
+              <button type="button" class="filter-btn" data-filter-cat="election" id="filter-cat-election" aria-pressed="false">選挙・制度</button>
+            </div>
+
+            <div class="timeline-search-wrap">
+              <label class="sr-only" for="timeline-search">年表キーワード検索</label>
+              <input
+                type="search"
+                id="timeline-search"
+                class="search-input"
+                placeholder="年・政党名・人物で検索（例：政友会、55年体制、2026）"
+              />
+              <button type="button" class="filter-btn" id="timeline-sort-btn">並び順：古い順 (1874→2026)</button>
+              <button type="button" class="filter-btn" id="timeline-expand-btn">詳細をすべて開く</button>
+            </div>
+          </div>
+
+          <div class="timeline-status-bar">
+            <span id="timeline-count">読み込み中...</span>
+            <div id="active-party-filter-wrap"></div>
+          </div>
+        </div>
+
+        <div class="timeline-list" id="timeline-list" aria-live="polite">
+          <!-- Populated by js/app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SPONSOR BANNER 1: MID-PAGE EDITORIAL PR FOR HISATORNOTEBOOK
+         ==================================================================== -->
+    <aside class="sponsor-section" aria-label="PR・スポンサー案内：HisatorNotebook">
+      <div class="container">
+        <div class="sponsor-card">
+          <div class="sponsor-grid">
+            <div class="sponsor-logo-box">
+              <img
+                src="./assets/hisator-logo.png"
+                width="72"
+                height="72"
+                alt="HisatorNotebook 公式アプリアイコン"
+                decoding="async"
+              />
+              <span class="sponsor-pr-tag">PR · 広告</span>
+            </div>
+
+            <div>
+              <p class="sponsor-eyebrow">ALL-IN-ONE AI WORKSPACE · Windows / Android</p>
+              <h2 class="sponsor-title">複雑な政党の系譜図・日本史ノート・PDF資料・資格対策を、1つのアプリに。</h2>
+              <p class="sponsor-desc">
+                <strong>HisatorNotebook</strong> は、階層マインドマップ・自由ノート・PDFへの直接ペン書き込み・Office / Markdown 編集・広告なしの集中動画学習プレイヤー・3大AI（ChatGPT / Gemini / Claude）＆3大 AI CLI 連携・317資格試験対策パネルを1つに統合したオールインワン・ワークスペース。日本近現代史の年表整理や公務員試験・政治経済の体系的な学習にも活躍します。
+              </p>
+              <ul class="sponsor-features">
+                <li>階層マインドマップ ＆ ミニマップ</li>
+                <li>PDF ペン書込 / Office / Markdown</li>
+                <li>広告なし集中動画プレイヤー</li>
+                <li>3大AI ＆ 317資格試験対策</li>
+                <li>2分割・4画面分割ワークスペース</li>
+              </ul>
+            </div>
+
+            <div class="sponsor-cta">
+              <a
+                class="btn btn-primary"
+                id="ad-mid-cta"
+                href="https://hisator-notebook.com/"
+                target="_blank"
+                rel="sponsored noopener noreferrer"
+              >
+                HisatorNotebook 公式サイトへ ↗
+              </a>
+              <span class="sponsor-platform-note">Windows 10/11 · Android 8.0+ · 30言語対応</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ====================================================================
+         SECTION 3: INTERACTIVE PARTY GENEALOGY & SYSTEM COMPARISON
+         ==================================================================== -->
+    <section class="section section-alt" id="genealogy" aria-labelledby="genealogy-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">SECTION 03 · INTERACTIVE LINEAGE MAP</p>
+            <h2 id="genealogy-heading">インタラクティブ政党系譜図（合流・分裂・継承）</h2>
+            <p class="section-desc" id="genealogy-subtitle">
+              各政党ノードをクリックすると、その政党の系譜（前身・後継のつながり）がハイライトされ、右側の詳細パネルに歴史的解説が表示されます。
+            </p>
+          </div>
+        </div>
+
+        <div class="genealogy-tabs" role="tablist" aria-label="系譜図の時代切り替え">
+          <button
+            type="button"
+            class="genealogy-tab is-active"
+            role="tab"
+            aria-selected="true"
+            data-genealogy-tab="prewar"
+            id="tab-genealogy-prewar"
+          >
+            戦前編（1874–1945）
+          </button>
+          <button
+            type="button"
+            class="genealogy-tab"
+            role="tab"
+            aria-selected="false"
+            data-genealogy-tab="postwar55"
+            id="tab-genealogy-postwar55"
+          >
+            戦後・55年体制編（1945–1993）
+          </button>
+          <button
+            type="button"
+            class="genealogy-tab"
+            role="tab"
+            aria-selected="false"
+            data-genealogy-tab="modern"
+            id="tab-genealogy-modern"
+          >
+            平成・令和再編編（1993–2026）
+          </button>
+        </div>
+
+        <div class="genealogy-legend" aria-label="系譜図の凡例">
+          <span class="legend-item"><span class="legend-swatch" style="background:#244b73;"></span>保守・旧政友/自民系</span>
+          <span class="legend-item"><span class="legend-swatch" style="background:#2d6a6b;"></span>立憲・旧改進/民主系</span>
+          <span class="legend-item"><span class="legend-swatch" style="background:#8d6b2f;"></span>中道・公明/民社/国民系</span>
+          <span class="legend-item"><span class="legend-swatch" style="background:#9c3d3b;"></span>社会・無産・共産系</span>
+          <span class="legend-item"><span class="legend-swatch" style="background:#486342;"></span>改革・新党・維新系</span>
+          <span class="legend-item"><span class="legend-swatch" style="background:#6e5274;"></span>新興・SNS時代政党</span>
+          <span class="legend-item"><span class="legend-line"></span>合流・改称・継承</span>
+          <span class="legend-item"><span class="legend-line is-dashed"></span>分裂・離党・連立合流</span>
+        </div>
+
+        <div class="genealogy-workspace">
+          <div class="genealogy-canvas-wrap" id="genealogy-canvas">
+            <!-- SVG populated by js/genealogy.js -->
+          </div>
+
+          <aside class="genealogy-inspector" aria-live="polite" aria-label="選択中の政党詳細">
+            <p class="inspector-kicker" id="inspector-lineage">政党インスペクター</p>
+            <h3 class="inspector-name" id="inspector-name">政党を選択してください</h3>
+            <span class="inspector-years" id="inspector-years">--</span>
+            <p class="inspector-desc" id="inspector-desc">系譜図上の各ボックスをクリックすると、結党経緯・主な指導者・前身/後継政党を表示します。</p>
+            <dl class="inspector-dl">
+              <div>
+                <dt>主な指導者・代表</dt>
+                <dd id="inspector-leaders">--</dd>
+              </div>
+              <div>
+                <dt>前身・母体</dt>
+                <dd id="inspector-predecessor">--</dd>
+              </div>
+              <div>
+                <dt>後継・現在の位置づけ</dt>
+                <dd id="inspector-successor">--</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+
+        <!-- Structural Comparison Table -->
+        <div class="system-compare-block">
+          <h3>選挙制度と政党システムの変遷比較</h3>
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>時代区分</th>
+                  <th>主な選挙制度</th>
+                  <th>政党制の構造</th>
+                  <th>政権・連立の類型</th>
+                  <th>政党資金・法制度</th>
+                </tr>
+              </thead>
+              <tbody id="system-compare-body">
+                <!-- Populated by js/app.js -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 4: CURRENT NATIONAL PARTIES (2026)
+         ==================================================================== -->
+    <section class="section" id="current-parties" aria-labelledby="current-parties-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">SECTION 04 · CONTEMPORARY LANDSCAPE (NOV 2026)</p>
+            <h2 id="current-parties-heading">現代日本の国政政党一覧（2026年11月時点）</h2>
+            <p class="section-desc">
+              公職選挙法・政治資金規正法・政党助成法の要件を満たし、国会に議席を有する全13政党の事実データ一覧です（議席数は2026年11月13日時点の所属議員ベース、院内会派人数とは一部異なります）。
+            </p>
+          </div>
+        </div>
+
+        <div class="seat-charts-grid" aria-label="衆議院・参議院の党派別議席構成">
+          <div class="seat-chart-card">
+            <div class="seat-chart-head">
+              <h3>衆議院 議席構成</h3>
+              <span class="seat-chart-total">定数 465（過半数 233）</span>
+            </div>
+            <div class="seat-stacked-bar" id="lower-seat-bar" role="img" aria-label="衆議院の党派別議席割合バー"></div>
+            <div class="seat-legend" id="lower-seat-legend"></div>
+          </div>
+
+          <div class="seat-chart-card">
+            <div class="seat-chart-head">
+              <h3>参議院 議席構成</h3>
+              <span class="seat-chart-total">定数 248（過半数 125）</span>
+            </div>
+            <div class="seat-stacked-bar" id="upper-seat-bar" role="img" aria-label="参議院の党派別議席割合バー"></div>
+            <div class="seat-legend" id="upper-seat-legend"></div>
+          </div>
+        </div>
+
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>政党名・立場</th>
+                <th>設立年月日</th>
+                <th>届出上の代表者</th>
+                <th class="num-cell">衆議院</th>
+                <th class="num-cell">参議院</th>
+                <th class="num-cell">合計</th>
+                <th>歴史的系譜</th>
+                <th>各党が掲げる基本方針の要点</th>
+              </tr>
+            </thead>
+            <tbody id="current-parties-body">
+              <!-- Populated by js/app.js -->
+            </tbody>
+          </table>
+        </div>
+
+        <p class="source-footnote">
+          ※ 出典：総務省「政党・政治資金団体一覧」、衆議院・参議院公表資料（2026年11月13日時点）。上記13政党のほか、政治資金規正法上の政党要件（直近国政選挙での得票率2%以上）を満たしつつ国会に議席を有さない政党として「みんなでつくる党」が存在します。また、衆議院・参議院には諸派・無所属議員および欠員が含まれます。
+        </p>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 5: GLOSSARY & STRUCTURAL CONCEPTS
+         ==================================================================== -->
+    <section class="section section-alt" id="glossary" aria-labelledby="glossary-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">SECTION 05 · KEY CONCEPTS &amp; INSTITUTIONS</p>
+            <h2 id="glossary-heading">政党史を読み解くキーワード・制度解説</h2>
+            <p class="section-desc">
+              日本の政党の離合集散を理解するうえで欠かせない憲政史用語や選挙・資金制度を簡潔に解説しています。
+            </p>
+          </div>
+        </div>
+
+        <div class="glossary-search-row">
+          <label class="sr-only" for="glossary-search">用語を検索</label>
+          <input
+            type="search"
+            id="glossary-search"
+            class="search-input"
+            placeholder="用語を検索（例：憲政の常道、政党助成法、ねじれ国会）"
+          />
+          <span id="glossary-count" style="font-size:0.84rem;color:var(--ink-muted);">12件 / 全12語</span>
+        </div>
+
+        <div class="glossary-grid" id="glossary-grid">
+          <!-- Populated by js/app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 6: INTERACTIVE HISTORY QUIZ
+         ==================================================================== -->
+    <section class="section" id="quiz" aria-labelledby="quiz-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">SECTION 06 · KNOWLEDGE CHECK</p>
+            <h2 id="quiz-heading">日本政党史 理解度確認クイズ（全10問）</h2>
+            <p class="section-desc">
+              明治期の愛国公党から55年体制、平成の政治改革、2025〜2026年の最新動向まで、歴史的事実を4択で確認できます。
+            </p>
+          </div>
+        </div>
+
+        <div class="quiz-shell" id="quiz-shell">
+          <!-- Populated by js/app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SPONSOR BANNER 2: COMPACT PRE-FOOTER PR STRIP
+         ==================================================================== -->
+    <aside class="sponsor-section" aria-label="PR・スポンサー案内：HisatorNotebook（フッター前）">
+      <div class="container">
+        <div class="sponsor-compact">
+          <div class="sponsor-compact-main">
+            <img
+              src="./assets/hisator-logo.png"
+              width="44"
+              height="44"
+              alt="HisatorNotebook アイコン"
+              decoding="async"
+            />
+            <div>
+              <div class="sponsor-compact-title">
+                <span>HisatorNotebook — マップもノートもPDFも動画も 1 つに</span>
+                <span class="sponsor-pr-tag">PR · 広告</span>
+              </div>
+              <p class="sponsor-compact-text">
+                歴史年表や政党系譜図のマインドマップ整理、PDF資料への直接書き込み、4画面分割・3大AI資格対策を Windows / Android で快適に。
+              </p>
+            </div>
+          </div>
+          <a
+            class="btn btn-secondary btn-sm"
+            id="ad-bottom-cta"
+            href="https://hisator-notebook.com/"
+            target="_blank"
+            rel="sponsored noopener noreferrer"
+          >
+            hisator-notebook.com へ ↗
+          </a>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- ====================================================================
+       SITE FOOTER WITH VISITOR COUNTER PANEL & REFERENCES
+       ==================================================================== -->
+  <footer class="site-footer" id="visitor-counter">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a class="footer-brand" href="#top">
+            <img class="brand-mark" src="./favicon.svg" width="32" height="32" alt="" />
+            <span class="brand-text">
+              <span class="brand-title">日本政党史アーカイブ</span>
+              <span class="brand-sub">History of Japanese Political Parties (1874–2026)</span>
+            </span>
+          </a>
+          <p class="footer-desc">
+            明治期の自由民権運動から2026年の現代国政まで、日本の政党の歴史を時系列順かつ客観的にたどるための静的Webアーカイブです。
+          </p>
+          <div class="footer-sources">
+            <h3>主な参考文献・公的出典</h3>
+            <ul>
+              <li>
+                <a href="https://www.ndl.go.jp/modern/" target="_blank" rel="noopener noreferrer">国立国会図書館「史料にみる日本の近代」「近代日本人の肖像」</a>
+              </li>
+              <li>
+                <a href="https://www.kantei.go.jp/jp/rekidainaikaku/index.html" target="_blank" rel="noopener noreferrer">首相官邸「歴代内閣」</a>
+              </li>
+              <li>
+                <a href="https://www.soumu.go.jp/senkyo/seiji_s/naruhodo02.html" target="_blank" rel="noopener noreferrer">総務省「政党・政治資金団体一覧」「政党助成制度」「国政選挙結果調」</a>
+              </li>
+              <li>
+                <a href="https://www.sangiin.go.jp/" target="_blank" rel="noopener noreferrer">衆議院・参議院 公表資料・会派別所属議員数一覧</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Visitor Counter Widget -->
+        <section class="vc-panel" aria-labelledby="vc-panel-heading">
+          <div class="vc-panel-head">
+            <h3 class="vc-panel-title" id="vc-panel-heading">来客数カウンター</h3>
+            <span class="vc-status-badge">
+              <span class="vc-dot" id="vc-status-dot" aria-hidden="true"></span>
+              <span id="vc-status-note">集計取得中...</span>
+            </span>
+          </div>
+
+          <div class="vc-metrics">
+            <div class="vc-metric-box">
+              <div class="vc-metric-label">累計来客数</div>
+              <div class="vc-metric-value" id="footer-visitor-count">--</div>
+            </div>
+            <div class="vc-metric-box">
+              <div class="vc-metric-label">本日の来客数 (JST)</div>
+              <div class="vc-metric-value" id="today-visitor-count">--</div>
+            </div>
+            <div class="vc-metric-box">
+              <div class="vc-metric-label">あなたの訪問回数</div>
+              <div class="vc-metric-value" id="personal-visit-count">--</div>
+            </div>
+          </div>
+
+          <p class="vc-panel-note">
+            ※ 同一セッション内の再読み込みによる重複カウントを防止しています。公開カウントAPI（Abacus）で全訪問者の累計・日別（日本標準時）を集計し、オフライン時はブラウザ内キャッシュへ安全にフォールバックします。
+          </p>
+        </section>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 日本政党史アーカイブ · Published on GitHub Pages</span>
+        <span>
+          PR Partner:
+          <a href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer">HisatorNotebook (hisator-notebook.com)</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/data.js" defer></script>
+  <script src="./js/genealogy.js" defer></script>
+  <script src="./js/counter.js" defer></script>
+  <script src="./js/app.js" defer></script>
+</body>
+</html>
